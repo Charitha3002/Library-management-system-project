@@ -1,0 +1,82 @@
+/* Base Styles & Variables */
+:root {
+    --primary-color: #4e73df;
+    --primary-dark: #2e59d9;
+    --secondary-color: #858796;
+    --success-color: #1cc88a;
+    --info-color: #36b9cc;
+    --warning-color: #f6c23e;
+    --danger-color: #e74a3b;
+    --dark-color: #5a5c69;
+    --light-color: #f8f9fc;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark-color);
+    background-color: var(--light-color);
+}
+
+/* Auth Pages */
+.auth-body {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--info-color) 100%);
+}
+
+/* Sidebar Navigation (Admin) */
+#layoutSidenav {
+    display: flex;
+}
+#layoutSidenav_nav {
+    width: 225px;
+    flex-shrink: 0;
+    transition: transform 0.15s ease-in-out;
+}
+#layoutSidenav_content {
+    min-width: 0;
+    flex-grow: 1;
+    min-height: calc(100vh - 56px);
+    transition: margin 0.15s ease-in-out;
+}
+.sb-sidenav-dark {
+    background-color: #212529;
+    color: rgba(255, 255, 255, 0.5);
+}
+.sb-sidenav-dark .nav-link {
+    color: rgba(255, 255, 255, 0.5);
+}
+.sb-sidenav-dark .nav-link:hover {
+    color: #fff;
+}
+.sb-sidenav-dark .nav-link.active {
+    color: #fff;
+    font-weight: 600;
+}
+.sb-sidenav-menu-heading {
+    padding: 1.75rem 1rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.25);
+}
+
+/* Tables */
+.table th {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    color: var(--secondary-color);
+}
+.badge-status {
+    padding: 0.4em 0.6em;
+    border-radius: 0.35rem;
+    font-size: 0.85em;
+    font-weight: 500;
+}
+.bg-success-light { background-color: #e3f2fd; color: #0d6efd; }
+.bg-warning-light { background-color: #fff3cd; color: #856404; }
+.bg-danger-light { background-color: #f8d7da; color: #721c24; }
+
+/* Forms */
+.form-floating > label {
+    color: var(--secondary-color);
+}
